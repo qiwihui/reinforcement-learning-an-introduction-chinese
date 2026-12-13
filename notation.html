@@ -31,10 +31,17 @@
 <link rel="preconnect" href="https://googleads.g.doubleclick.net" crossorigin>
 <link rel="preconnect" href="https://tpc.googlesyndication.com" crossorigin>
 <link rel="dns-prefetch" href="https://fundingchoicesmessages.google.com">
-<!-- AdSense Auto ads: placement and formats are managed in AdSense. -->
-<script async
-        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8935595858652656"
-        crossorigin="anonymous"></script>
+<!-- AdSense Auto ads: load only on production hostname. -->
+<script>
+(function () {
+  if (window.location.hostname !== 'rl.qiwihui.com') return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8935595858652656';
+  document.head.appendChild(s);
+})();
+</script>
 
 </head>
 
